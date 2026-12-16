@@ -1,0 +1,36 @@
+CREATE TABLE IF NOT EXISTS products (
+ slug TEXT PRIMARY KEY,
+ name TEXT NOT NULL,
+ short_name TEXT NOT NULL,
+ category TEXT NOT NULL DEFAULT '',
+ status TEXT NOT NULL DEFAULT 'In development',
+ summary TEXT NOT NULL DEFAULT '',
+ description TEXT NOT NULL DEFAULT '',
+ platforms_json TEXT NOT NULL DEFAULT '[]',
+ features_json TEXT NOT NULL DEFAULT '[]',
+ links_json TEXT NOT NULL DEFAULT '{}',
+ pricing TEXT NOT NULL DEFAULT '',
+ logo_key TEXT,
+ sort_order INTEGER NOT NULL DEFAULT 0,
+ updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS pages (
+ page_key TEXT PRIMARY KEY,
+ content_json TEXT NOT NULL DEFAULT '{}',
+ updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS media (
+ media_id TEXT PRIMARY KEY,
+ object_key TEXT NOT NULL UNIQUE,
+ filename TEXT NOT NULL,
+ mime_type TEXT NOT NULL,
+ size_bytes INTEGER NOT NULL,
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS audit_log (
+ audit_id INTEGER PRIMARY KEY AUTOINCREMENT,
+ actor_email TEXT NOT NULL,
+ action TEXT NOT NULL,
+ target TEXT NOT NULL,
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
