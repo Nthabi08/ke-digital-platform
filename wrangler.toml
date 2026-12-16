@@ -1,0 +1,22 @@
+name = "ke-group-manager"
+main = "src/worker.js"
+compatibility_date = "2026-12-16"
+
+[assets]
+directory = "./admin"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ke-group-manager"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "ke-group-manager-media"
+
+[vars]
+ACCESS_TEAM_DOMAIN = "https://REPLACE_WITH_YOUR_CLOUDFLARE_ACCESS_TEAM.cloudflareaccess.com"
+ACCESS_AUD = "REPLACE_WITH_ACCESS_APPLICATION_AUD_TAG"
