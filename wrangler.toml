@@ -18,5 +18,5 @@ binding = "MEDIA"
 bucket_name = "ke-group-manager-media"
 
 [vars]
-ACCESS_TEAM_DOMAIN = "https://REPLACE_WITH_YOUR_CLOUDFLARE_ACCESS_TEAM.cloudflareaccess.com"
-ACCESS_AUD = "REPLACE_WITH_ACCESS_APPLICATION_AUD_TAG"
+ACCESS_TEAM_DOMAIN = "https://aged-king-ebb7.cloudflareaccess.com"
+ACCESS_AUD = "3be5cb9074db3054bb93299c2094e3e919ab94b76d80721ab03a520494b499b3"
