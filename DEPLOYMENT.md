@@ -33,3 +33,7 @@ Copy the returned database_id into wrangler.toml.
 
 ## Important
 This repository branch contains the management application only. The public site's main branch and existing Worker are not changed by these files. The first release needs a security review, real Access policy, database/bucket creation, and a deployment test before being used for business-critical changes.
+
+
+## Git-connected deployment
+Cloudflare Workers Builds is connected to the `management-app` branch. A commit to this branch triggers a separate manager deployment. Keep the production branch set to `management-app`; never change it to `main`.
