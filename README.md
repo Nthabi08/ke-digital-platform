@@ -18,7 +18,20 @@ Open this folder in VS Code and use the Live Server extension, or run any static
 Edit `products.json` and add an object following the existing structure. Use a verified product logo and approved copy before public release. The current monogram artwork is a temporary placeholder, not a replacement for approved product logos. Add approved documents to a product's `documents` array only after the document files are included and their links are verified.
 
 ## Deployment
-This is a static site and can be hosted on any standard static web host. For Cloudflare Pages, create a project from the Git repository, use the project root as the build directory, and leave the build command blank. Associate `digital.kegroupko.co.za` through the Cloudflare Pages Custom Domains workflow. If DNS is managed elsewhere, add the exact CNAME target Cloudflare provides; do not guess the target. Do not change the apex domain's DNS records as part of this subdomain deployment.
+This is a static site and can be hosted on any standard static web host. For Cloudflare Pages:
+
+1. Create a Pages project from `Nthabi08/ke-digital-platform`.
+2. Select the `main` branch.
+3. Use the repository root as the build directory.
+4. Leave the build command blank.
+5. Add the custom domain `digital.kegroupko.co.za` through **Pages → Custom domains**.
+6. If Cloudflare asks for DNS changes, apply only the exact subdomain record it provides. Do not change the apex domain's DNS records.
+
+After HTTPS is active, open Google Search Console, add `https://digital.kegroupko.co.za` as a Domain or URL-prefix property, complete the ownership verification, and submit:
+
+`https://digital.kegroupko.co.za/sitemap.xml`
+
+Google indexing is not instant; Search Console will show crawl and indexing status. New products should be added to `products.json`, and their URLs should also be added to `sitemap.xml`.
 
 ## Important: before public launch
 See `LAUNCH-COMPLIANCE-CHECKLIST.md`. The included legal pages are editable draft frameworks and intentionally identify missing company details. They are not legal advice and do not establish that the live site or any app complies with POPIA, ECTA, CPA, WCAG or app-store rules. Verify all facts, data flows, service providers and legal obligations before publishing.
