@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "slug": "orderly-books",
     "name": "Orderly Books Accounting Studio",
@@ -7,7 +7,7 @@
     "status": "In testing",
     "statusClass": "",
     "monogram": "OB",
-    "logo": "assets/orderly-books-logo.png",
+    "logo": "assets/orderly-books-logo.webp",
     "logoAlt": "Orderly Books logo",
     "description": "A local-first accounting workspace for sole proprietors, freelancers and small companies operating in South Africa. It helps organise everyday records, prepare financial reports and review assisted SARS working papers.",
     "summary": "South African accounting and reporting workspace.",
@@ -21,19 +21,19 @@
       "Local document imports and catch-up reconstruction"
     ],
     "images": [
-      "assets/orderly-books-hero-cover.png",
-      "assets/orderly-books-dashboard.png",
-      "assets/orderly-books-invoices.png",
-      "assets/orderly-books-ledger.png",
-      "assets/orderly-books-sars-working-papers.png",
-      "assets/orderly-books-reports.png",
-      "assets/orderly-books-catch-up.png",
-      "assets/orderly-books-plans.png",
-      "assets/orderly-books-mobile.png"
+      "assets/orderly-books-hero-cover.webp",
+      "assets/orderly-books-dashboard.webp",
+      "assets/orderly-books-invoices.webp",
+      "assets/orderly-books-ledger.webp",
+      "assets/orderly-books-sars-working-papers.webp",
+      "assets/orderly-books-reports.webp",
+      "assets/orderly-books-catch-up.webp",
+      "assets/orderly-books-plans.webp",
+      "assets/orderly-books-mobile.webp"
     ],
     "documents": [
-      { "label": "Privacy policy", "url": "orderly-books-privacy-policy.html" },
-      { "label": "Terms of service", "url": "orderly-books-terms-of-service.html" },
+      { "label": "Privacy policy", "url": "/orderly-books-privacy-policy" },
+      { "label": "Terms of service", "url": "/orderly-books-terms-of-service" },
       { "label": "Induction manual (PDF)", "url": "assets/Orderly-Books-Induction-Manual.pdf" }
     ]
   },
@@ -45,7 +45,7 @@
     "status": "In development",
     "statusClass": "",
     "monogram": "FTF",
-    "logo": "assets/ftf-logo-512.png",
+    "logo": "assets/ftf-logo-512.webp",
     "logoAlt": "First Things First Prayer Lock logo",
     "description": "A faith-centred prayer and reflection application built around the principle of giving God the first room.",
     "summary": "Prayer, reflection and purposeful pause.",
@@ -57,13 +57,13 @@
       "Daily faith-centred engagement"
     ],
     "images": [
-      "assets/ftf-feature-graphic-1024x500.png",
-      "assets/ftf-screenshot-home-1080x1920.png",
-      "assets/ftf-screenshot-features-1080x1920.png"
+      "assets/ftf-feature-graphic-1024x500.webp",
+      "assets/ftf-screenshot-home-1080x1920.webp",
+      "assets/ftf-screenshot-features-1080x1920.webp"
     ],
     "documents": [
-      { "label": "Privacy policy", "url": "ftf-privacy-policy.html" },
-      { "label": "Terms of service", "url": "ftf-terms-of-service.html" }
+      { "label": "Privacy policy", "url": "/ftf-privacy-policy" },
+      { "label": "Terms of service", "url": "/ftf-terms-of-service" }
     ]
   },
   {
@@ -74,7 +74,7 @@
     "status": "In development",
     "statusClass": "",
     "monogram": "FU",
-    "logo": "assets/follow-up-logo.png",
+    "logo": "assets/follow-up-logo.webp",
     "logoAlt": "Follow-Up logo",
     "description": "A multi-church follow-up application intended to help churches organise member engagement within their own private workspaces.",
     "summary": "A multi-church member follow-up platform.",

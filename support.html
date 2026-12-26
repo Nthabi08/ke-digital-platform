@@ -1,6 +1,6 @@
-﻿<!doctype html><html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171614"><meta name="description" content="Product support and contact details for Karolo Entle Group digital products."><title>Support | Karolo Entle Group</title><link rel="icon" href="assets/ke-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><script defer src="app.js"></script></head><body>
+<!doctype html><html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://digital.kegroupko.co.za/support"><meta name="theme-color" content="#171614"><meta name="description" content="Product support and contact details for Karolo Entle Group digital products."><title>Support | Karolo Entle Group</title><link rel="icon" href="assets/ke-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><script defer src="app.js"></script></head><body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">KE</span><span class="brand-name">KAROLO ENTLE<small>GROUP (PTY) LTD</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">Menu</button><nav id="primary-nav" class="nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a class="active" href="support.html">Contact</a></nav></header>
+<header class="site-header"><a class="brand" href="/index"><span class="brand-mark">KE</span><span class="brand-name">KAROLO ENTLE<small>GROUP (PTY) LTD</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">Menu</button><nav id="primary-nav" class="nav"><a href="/index">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/portfolio">Portfolio</a><a href="/about">About</a><a class="active" href="/support">Contact</a></nav></header>
 <main id="main">
 <section class="page-hero"><p class="eyebrow light"><span></span>Contact</p><h1>Let's talk.</h1><p>Need help with a product, want to discuss a service, or have an idea you'd like to build? Send a message and we'll get back to you.</p></section>
 <article class="content-page">
@@ -39,19 +39,6 @@
 <p>For product support, include the product name, device or browser, and app version if relevant. For service enquiries, tell us a bit about what you need and we'll take it from there.</p>
 </article>
 </main>
-<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">KE</span><span class="brand-name">KAROLO ENTLE<small>GROUP (PTY) LTD</small></span></a><p>Digital division of Karolo Entle Group (Pty) Ltd.</p><nav aria-label="Footer"><a href="services.html">Services</a><a href="products.html">Products</a><a href="portfolio.html">Portfolio</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Contact</a></nav><small>&copy; <span id="year"></span> Karolo Entle Group (Pty) Ltd. All rights reserved.</small></footer>
-<script>
-document.getElementById('contact-form')?.addEventListener('submit', function(e){
-  e.preventDefault();
-  const d = new FormData(this);
-  const name = (d.get('name')||'').toString().trim();
-  const email = (d.get('email')||'').toString().trim();
-  const product = (d.get('product')||'General enquiry').toString().trim();
-  const message = (d.get('message')||'').toString().trim();
-  const subject = encodeURIComponent(`[${product}] Website enquiry from ${name}`);
-  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nProduct: ${product}\n\nMessage:\n${message}`);
-  window.location.href = `mailto:kegroupko@outlook.com?subject=${subject}&body=${body}`;
-});
-</script>
+<footer class="site-footer"><a class="brand footer-brand" href="/index"><span class="brand-mark">KE</span><span class="brand-name">KAROLO ENTLE<small>GROUP (PTY) LTD</small></span></a><p>Digital division of Karolo Entle Group (Pty) Ltd.</p><nav aria-label="Footer"><a href="/services">Services</a><a href="/products">Products</a><a href="/portfolio">Portfolio</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Contact</a></nav><small>&copy; <span id="year"></span> Karolo Entle Group (Pty) Ltd. All rights reserved.</small></footer>
 </body></html>
 
