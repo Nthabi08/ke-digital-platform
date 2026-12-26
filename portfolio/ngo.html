@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hands of Hope | Care that reaches people</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2d2a27;--warm:#f7f3ee;--clay:#c96f4a;--clay2:#e8b59e;--sage:#7e9a86;--sand:#efe7dc}
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--warm);line-height:1.7}
+.mockbar{background:#2a2725;color:#f3eee6;padding:10px 18px;font:600 12px/1.4 system-ui;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.mockbar a{color:#e7c98f}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{padding:22px 0;background:var(--warm);border-bottom:1px solid #e3dbd0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font:400 30px "DM Serif Display",serif;color:var(--ink);text-decoration:none}
+.navlinks{display:flex;gap:22px;font-weight:600;color:#5e5954}.navlinks a{color:inherit;text-decoration:none}
+.hero{padding:78px 0 40px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.eyebrow{color:var(--clay);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin:0 0 14px}
+h1,h2,h3{font-family:"DM Serif Display",serif;font-weight:400;margin:0 0 16px;line-height:1.08}
+h1{font-size:clamp(44px,6vw,76px)} h1 em{color:var(--clay);font-style:italic}
+.lead{font-size:19px;color:#5b5651;max-width:540px}
+.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:700;margin-top:10px}
+.hero-art{min-height:430px;border-radius:180px 180px 24px 24px;background:
+ radial-gradient(circle at 50% 35%, #f3d8cb 0 22%, transparent 23%),
+ linear-gradient(180deg,#ecdccf 0 55%, #d7c2aa 55% 100%);position:relative;overflow:hidden}
+.hands{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:180px;height:180px;border:2px solid #c96f4a55;border-radius:50%}
+.hands:before,.hands:after{content:"";position:absolute;background:#c98a72;border-radius:30px}
+.hands:before{width:28px;height:120px;left:48px;bottom:10px;transform:rotate(-25deg)} .hands:after{width:28px;height:120px;right:48px;bottom:10px;transform:rotate(25deg)}
+section{padding:72px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #e8e0d6;border-radius:24px;padding:30px}.card h3{font-size:32px}
+.icon{width:52px;height:52px;border-radius:50%;background:#fbefe9;color:var(--clay);display:grid;place-items:center;font-weight:700;margin-bottom:16px}
+.impact{background:var(--sand)}.impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.impact-item strong{display:block;font:400 44px "DM Serif Display",serif;color:var(--clay)}.impact-item span{color:#666;font-size:14px}
+.quote{max-width:820px;margin:0 auto;text-align:center}.quote p{font:400 clamp(30px,4vw,48px)/1.2 "DM Serif Display",serif;color:#3a3531}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.photo{min-height:340px;border-radius:28px;background:linear-gradient(135deg,#e9d7c7,#cfa68d)}
+.cta{background:#6f8a79;color:#f7f4ef;border-radius:30px;padding:42px}.cta h2{color:#fff}.cta p{color:#e6ece8}
+footer{padding:30px 0;border-top:1px solid #e3dbd0;color:#6a645c;font-size:14px}
+@media(max-width:850px){.hero-grid,.grid3,.impact-grid,.two{grid-template-columns:1fr}.navlinks{display:none}.hero-art{min-height:300px}}
+</style>
+</head>
+<body>
+<div class="mockbar"><span>Concept mockup created by KE Digital</span><a href="../portfolio.html">Back to KE portfolio</a></div>
+<header><div class="wrap nav"><a class="brand" href="#">Hands of Hope</a><nav class="navlinks"><a href="#">Our work</a><a href="#">Programs</a><a href="#">Stories</a><a href="#">Donate</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Humanitarian care in action</p>
+<h1>Every person deserves <em>dignity.</em></h1>
+<p class="lead">Hands of Hope supports families and communities through practical care, food support and compassionate outreach - one person, one need, one act of kindness at a time.</p>
+<a class="btn" href="#">Support the mission</a>
+</div><div class="hero-art" aria-hidden="true"><div class="hands"></div></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">What we do</p><h2>Care that reaches where it's needed.</h2>
+<div class="grid3">
+  <div class="card"><div class="icon">01</div><h3>Food support</h3><p>Nutritious food parcels and community meals for families facing difficult seasons.</p></div>
+  <div class="card"><div class="icon">02</div><h3>Community outreach</h3><p>On-the-ground support that meets people with respect, warmth and practical help.</p></div>
+  <div class="card"><div class="icon">03</div><h3>Safe spaces</h3><p>Programs that restore hope, connection and dignity for women, children and vulnerable families.</p></div>
+</div></div></section>
+
+<section class="impact"><div class="wrap impact-grid">
+  <div class="impact-item"><strong>2,500+</strong><span>Meals shared</span></div>
+  <div class="impact-item"><strong>480</strong><span>Families supported</span></div>
+  <div class="impact-item"><strong>35</strong><span>Community drives</span></div>
+  <div class="impact-item"><strong>1</strong><span>Shared mission of care</span></div>
+</div></section>
+
+<section><div class="wrap quote"><p>"Hope grows when people know they have not been forgotten."</p></div></section>
+
+<section style="padding-top:0"><div class="wrap two"><div class="photo" aria-hidden="true"></div><div class="cta">
+<p class="eyebrow" style="color:#f2dcc9">Get involved</p><h2>Be part of the hope.</h2>
+<p>Your time, donation or partnership can help us reach more people with care that truly matters.</p>
+<a class="btn" style="background:#f4efe8;color:#4f6659" href="#">Join us</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">Hands of Hope concept website. Design concept by KE Digital.</div></footer>
+</body></html>

@@ -12,3 +12,27 @@
 .detail-main .detail-links{margin-top:18px}
 @media(max-width:850px){.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.product-gallery{grid-template-columns:1fr}}
+/* Services & portfolio */
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.service-grid-home{grid-template-columns:repeat(3,minmax(0,1fr))}
+.service-card{background:#f8f5ee;border:1px solid var(--line);padding:28px 26px;display:flex;flex-direction:column;min-height:100%}
+.service-card h3{font:400 34px/1.05 var(--serif);margin:0 0 10px;letter-spacing:-.02em}
+.service-card p{color:#5f5a53;font-size:13px;line-height:1.75;margin:0 0 14px}
+.service-card-link{text-decoration:none;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.service-card-link:hover,.service-card-link:focus-visible{transform:translateY(-5px);border-color:#b88b58;box-shadow:0 15px 35px #31271912}
+.service-card-link .text-link{margin-top:auto;align-self:flex-start}
+.service-list{margin:8px 0 0;padding-left:18px;color:#5f5a53}.service-list li{margin:8px 0;font-size:13px;line-height:1.7}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.portfolio-card{background:#f8f5ee;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.portfolio-card:hover,.portfolio-card:focus-visible{transform:translateY(-5px);border-color:#b88b58;box-shadow:0 15px 35px #31271912}
+.portfolio-art{height:220px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:24px}
+.portfolio-art-inner{position:relative;z-index:2;color:#f4efe7}
+.portfolio-mark{display:block;font:400 56px/.9 var(--serif);letter-spacing:-.03em;margin-bottom:10px}
+.portfolio-label{font:700 10px var(--display);letter-spacing:.18em;text-transform:uppercase;color:#e8dcc8}
+.portfolio-content{padding:22px}.portfolio-title{font:400 32px/1.05 var(--serif);margin:0 0 10px;color:var(--ink)}
+.pa-agri{background:linear-gradient(160deg,#6d8b57,#3f5a35 60%,#5e4632)}
+.pa-construction{background:linear-gradient(160deg,#7a8087,#444a52 55%,#2b2f35)}
+.pa-ngo{background:linear-gradient(160deg,#d7a68f,#b96f57 55%,#7d8f82)}
+.pa-beauty{background:linear-gradient(160deg,#ead8d1,#d2afa1 55%,#b98979)}
+.pa-personal{background:linear-gradient(160deg,#9aa7a1,#5f6f69 55%,#2f3a3a)}
+@media(max-width:900px){.service-grid,.service-grid-home,.portfolio-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.service-card h3{font-size:30px}.portfolio-art{height:190px}}

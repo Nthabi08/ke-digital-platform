@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GreenRoot Farms | Growing with care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--soil:#3f2f23;--leaf:#4f7a4a;--leaf2:#7fa56a;--cream:#f6f2e8;--sand:#ebe3d2;--text:#2f2a24}
+*{box-sizing:border-box}body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;color:var(--text);background:var(--cream);line-height:1.6}
+.mockbar{background:#1f1d1a;color:#f3eee6;padding:10px 18px;font:600 12px/1.4 system-ui;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mockbar a{color:#e7c98f}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{padding:22px 0;border-bottom:1px solid #d8d0bf;background:rgba(246,242,232,.95);position:sticky;top:0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font:700 28px "Fraunces",serif;color:var(--soil);text-decoration:none}
+.navlinks{display:flex;gap:22px;font-weight:600;color:#5a5348}.navlinks a{text-decoration:none;color:inherit}
+.hero{padding:72px 0;background:linear-gradient(180deg,#efe8d8 0%,var(--cream) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.eyebrow{color:var(--leaf);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12px;margin:0 0 14px}
+h1,h2,h3{font-family:"Fraunces",serif;color:var(--soil);line-height:1.05;margin:0 0 16px}
+h1{font-size:clamp(42px,6vw,74px)} p.lead{font-size:19px;max-width:560px;color:#5a5348}
+.btn{display:inline-block;background:var(--leaf);color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:10px}
+.hero-art{min-height:420px;border-radius:28px;background:
+ radial-gradient(circle at 70% 25%, #d8e6bf 0 18%, transparent 19%),
+ linear-gradient(180deg,#a9c58a 0 38%,#7ea06a 38% 62%,#8b6a4a 62% 100%);
+ position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(63,47,35,.12)}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:999px;background:rgba(255,255,255,.25)}
+.hero-art:before{width:180px;height:180px;right:14%;top:12%}.hero-art:after{width:90px;height:220px;left:18%;bottom:22%;background:#6f9a5e;border-radius:90px 90px 10px 10px}
+section{padding:72px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #e3ddd0;border-radius:20px;padding:28px}.card h3{font-size:30px;margin-bottom:8px}
+.icon{width:48px;height:48px;border-radius:14px;background:#edf3e6;color:var(--leaf);display:grid;place-items:center;font-weight:700;margin-bottom:16px}
+.band{background:var(--soil);color:#f3ede2}.band h2{color:#f7f2e8}.band p{color:#ddd3c2;max-width:680px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.photo{min-height:320px;border-radius:24px;background:linear-gradient(135deg,#c8d8ae,#7a9a66)}
+footer{padding:30px 0;border-top:1px solid #ddd4c3;color:#6a645c;font-size:14px}
+@media(max-width:800px){.hero-grid,.grid3,.two{grid-template-columns:1fr}.navlinks{display:none}.hero-art{min-height:300px}}
+</style>
+</head>
+<body>
+<div class="mockbar"><span>Concept mockup created by KE Digital</span><a href="../portfolio.html">Back to KE portfolio</a></div>
+<header><div class="wrap nav"><a class="brand" href="#">GreenRoot Farms</a><nav class="navlinks"><a href="#">Our farm</a><a href="#">Produce</a><a href="#">Community</a><a href="#">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Local. Fresh. Rooted.</p>
+<h1>Good food starts with good ground.</h1>
+<p class="lead">GreenRoot Farms grows fresh produce with patience, care and respect for the land - bringing healthy harvests closer to the community.</p>
+<a class="btn" href="#">Explore our produce</a>
+</div><div class="hero-art" aria-hidden="true"></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">What we grow</p><h2>From our fields to your table.</h2>
+<div class="grid3">
+<div class="card"><div class="icon">01</div><h3>Seasonal vegetables</h3><p>Fresh, honest produce grown in season and harvested at the right time for flavour and nourishment.</p></div>
+<div class="card"><div class="icon">02</div><h3>Community supply</h3><p>Reliable supply for households, local markets and small businesses who value quality they can trust.</p></div>
+<div class="card"><div class="icon">03</div><h3>Sustainable farming</h3><p>We care for the soil, water and land so every harvest leaves room for the next generation.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap two"><div>
+<p class="eyebrow" style="color:#d7c89b">Our story</p>
+<h2>Grown with purpose.</h2>
+<p>GreenRoot began with a simple belief: when the land is cared for, people are nourished. We farm with steady hands and a long view, making sure every portion of our work gives back - to the soil, to families and to the future.</p>
+</div><div class="photo" aria-hidden="true"></div></div></section>
+
+<section><div class="wrap two"><div class="photo" style="background:linear-gradient(135deg,#eadfbe,#b6a074)" aria-hidden="true"></div><div>
+<p class="eyebrow">Work with us</p>
+<h2>Let's grow something good together.</h2>
+<p>Whether you're a local shop, a restaurant or a family looking for fresh produce, we'd love to hear from you.</p>
+<a class="btn" href="#">Get in touch</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">GreenRoot Farms concept website. Design concept by KE Digital.</div></footer>
+</body></html>

@@ -1,0 +1,67 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thabo Kale | Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2328;--muted:#5f666d;--bg:#f7f6f3;--paper:#fff;--accent:#2f6f62;--line:#e4e1da}
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+.mockbar{background:#1f2328;color:#f3eee6;padding:10px 18px;font:600 12px/1.4 system-ui;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.mockbar a{color:#e7c98f}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:24px 0}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-weight:700;text-decoration:none;color:var(--ink);font-size:18px}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-weight:500}.navlinks a{color:inherit;text-decoration:none}
+.hero{padding:56px 0 30px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin:0 0 14px}
+h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.1;margin:0 0 16px} h1{font-size:clamp(44px,6vw,78px)}
+.lead{font-size:19px;color:var(--muted);max-width:560px}
+.btn{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:700}
+.portrait{min-height:440px;border-radius:24px;background:linear-gradient(180deg,#d8ddd9,#9aa8a2);position:relative;overflow:hidden}
+.portrait:after{content:"TK";position:absolute;right:24px;bottom:10px;font:700 120px/1 "Playfair Display",serif;color:rgba(255,255,255,.28)}
+section{padding:68px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--paper);border:1px solid var(--line);padding:28px;border-radius:18px}.card h3{font-size:30px}
+.label{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.list{padding-left:18px;color:var(--muted)}
+.contact{background:var(--ink);color:#f5f3ee;border-radius:24px;padding:40px}.contact h2{color:#fff}.contact p{color:#d6d3cd}
+.contact .btn{background:#fff;color:var(--ink)}
+footer{padding:30px 0;color:#6d716f;font-size:14px}
+@media(max-width:850px){.hero-grid,.grid3,.two{grid-template-columns:1fr}.navlinks{display:none}.portrait{min-height:320px}}
+</style>
+</head>
+<body>
+<div class="mockbar"><span>Concept mockup created by KE Digital</span><a href="../portfolio.html">Back to KE portfolio</a></div>
+<header><div class="wrap nav"><a class="brand" href="#">Thabo Kale</a><nav class="navlinks"><a href="#">Work</a><a href="#">About</a><a href="#">Services</a><a href="#">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Project manager / Community builder</p>
+<h1>I help good ideas become real work.</h1>
+<p class="lead">I'm Thabo Kale, a project professional who brings people, plans and purpose together. I care about work that is practical, human and meaningful.</p>
+<a class="btn" href="#">View my work</a>
+</div><div class="portrait" aria-hidden="true"></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">Selected work</p><h2>Projects with purpose.</h2>
+<div class="grid3">
+  <div class="card"><div class="label">Community project</div><h3>Youth Skills Drive</h3><p>Coordinated a local skills programme connecting young people to mentors, training and opportunities.</p></div>
+  <div class="card"><div class="label">Business</div><h3>Small Business Support Hub</h3><p>Helped shape a support service for entrepreneurs needing structure, tools and practical guidance.</p></div>
+  <div class="card"><div class="label">Research</div><h3>Community Needs Report</h3><p>Led a research and reporting project that turned community voices into clear action points.</p></div>
+</div></div></section>
+
+<section class="about"><div class="wrap two">
+  <div><p class="eyebrow">About me</p><h2>Calm process. Real impact.</h2><p>I believe good work should make life easier for people. My approach is simple: listen carefully, plan clearly and deliver with care.</p></div>
+  <div><p class="eyebrow">What I bring</p>
+    <ul class="list">
+      <li>Project planning and coordination</li>
+      <li>Community and stakeholder engagement</li>
+      <li>Clear communication and reporting</li>
+      <li>Practical problem-solving</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap contact"><p class="eyebrow" style="color:#b9d9d2">Let's connect</p><h2>Have a project in mind?</h2><p>I'm always open to meaningful work and good conversations.</p><a class="btn" href="#">Get in touch</a></div></section>
+</main>
+<footer><div class="wrap">Thabo Kale concept website. Design concept by KE Digital.</div></footer>
+</body></html>
