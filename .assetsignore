@@ -1,6 +1,0 @@
-.git/**
-.gitignore
-.assetsignore
-wrangler.toml
-README.md
-LAUNCH-COMPLIANCE-CHECKLIST.md
