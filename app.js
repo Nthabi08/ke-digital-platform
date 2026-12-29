@@ -67,9 +67,38 @@ async function initProduct() {
     const dims = IMAGE_SIZES[src] || [1200, 763];
     return `<figure class="gallery-item"><img loading="lazy" decoding="async" width="${dims[0]}" height="${dims[1]}" src="${esc(src)}" alt="${esc(p.shortName)} screenshot ${i + 1}"></figure>`;
   }).join('');
+  const offers = (p.offers || []).map(o => `<section class="offer-banner"><p class="eyebrow"><span></span>${esc(o.eyebrow || 'Special offer')}</p><h2>${esc(o.title)}</h2><p>${esc(o.description)}</p><div class="offer-banner-actions"><a class="button button-gold" href="${esc(o.ctaUrl)}"><strong>${esc(o.ctaLabel)}</strong><span aria-hidden="true">&rarr;</span></a>${o.sourceUrl ? `<a class="text-link light-text-link" href="${esc(o.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(o.sourceLabel || 'View the offer')}</a>` : ''}</div>${(o.points || []).length ? `<ul class="offer-banner-points">${o.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</section>`).join('');
   root.innerHTML = `<div class="page-hero"><p class="eyebrow light"><span></span>${esc(p.category)} / KE Product</p><h1>${esc(p.shortName)}</h1><p>${esc(p.description)}</p><span class="status ${esc(p.statusClass || '')}">${esc(p.status)}</span></div>
 <section class="product-detail"><div class="detail-art">${productLogo(p, true)}</div><div class="detail-main"><p class="product-kicker">Product information</p><h2 class="product-title">${esc(p.name)}</h2><p>${esc(p.description)}</p><h3>What it offers</h3><ul>${(p.features || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul><h3>Availability</h3><p>${(p.platforms || []).map(esc).join(' | ') || 'Details to be confirmed.'}</p><h3>Resources</h3><div class="detail-links">${docs || '<div class="resource-link"><strong>Documents coming soon</strong><span>Product documents will be published here when available.</span></div>'}<a class="resource-link" href="/support"><strong>Support and enquiries</strong><span>Contact KE Group for help</span></a><a class="resource-link" href="/products"><strong>All products</strong><span>Back to KE products</span></a></div></div></section>
+${offers}
 ${images ? `<section class="section-wrap gallery-section"><div class="section-heading"><div><p class="eyebrow"><span></span>Product visuals</p><h2>See the product.</h2></div></div><div class="product-gallery">${images}</div></section>` : ''}`;
+}
+
+function initTaxAffiliateEmail() {
+  const form = $('#tax-affiliate-email-form');
+  if (!form) return;
+  const status = $('#tax-affiliate-email-status');
+  const openLink = $('#open-tax-affiliate-email');
+  const fields = ['company', 'siteName', 'website', 'audience', 'marketing'];
+  const message = () => {
+    const d = new FormData(form);
+    return `Hello TaxTim,\n\nI would like to register as a TaxTim affiliate and get the free embeddable tax widget link for my website.\n\nCompany name and industry: ${String(d.get('company') || '').trim() || '[your company name and industry]'}\nName of website / app / mailing list: ${String(d.get('siteName') || '').trim() || '[name of your website / app / mailing list]'}\nWebsite address: ${String(d.get('website') || '').trim() || '[website address]'}\nSize of active user base / monthly traffic / mailing list: ${String(d.get('audience') || '').trim() || '[size of active user base / monthly traffic / mailing list]'}\nHow I intend to market / share TaxTim, to whom and how: ${String(d.get('marketing') || '').trim() || '[how you intend to market / share TaxTim, to whom and how]'}\n\nBy writing to you I agree to the TaxTim affiliate terms and conditions (https://www.taxtim.com/za/affiliate-signup).\n\nKind regards`;
+  };
+  const syncLink = () => {
+    if (openLink) openLink.href = `mailto:marketing@taxtim.com?subject=${encodeURIComponent('TaxTim affiliate signup — free tax widgets')}&body=${encodeURIComponent(message())}`;
+  };
+  fields.forEach(name => form.elements[name]?.addEventListener('input', syncLink));
+  syncLink();
+  $('#copy-tax-affiliate-email')?.addEventListener('click', async () => {
+    const text = message();
+    try {
+      await navigator.clipboard.writeText(text);
+      if (status) status.textContent = 'Email text copied. Paste it into an email to marketing@taxtim.com.';
+    } catch {
+      if (status) status.textContent = 'Clipboard unavailable here — use “Open in email app” or select and copy the message from your email app.';
+      syncLink();
+    }
+  });
 }
 
 function initContactForm() {
@@ -100,4 +129,5 @@ if (toggle) {
 $('#year') && ($('#year').textContent = new Date().getFullYear());
 initHome();
 initProduct();
+initTaxAffiliateEmail();
 initContactForm();

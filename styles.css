@@ -34,3 +34,33 @@
 .pa-personal{background:linear-gradient(160deg,#9aa7a1,#5f6f69 55%,#2f3a3a)}
 @media(max-width:900px){.site-header{height:76px;padding:0 20px}.brand-mark{font-size:42px}.brand-name{font-size:11px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:75px;left:0;right:0;background:var(--paper);padding:18px 24px;flex-direction:column;gap:9px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.service-grid,.service-grid-home,.portfolio-grid{grid-template-columns:1fr}.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.service-card h3{font-size:30px}.portfolio-art{height:190px}.product-gallery{grid-template-columns:1fr}}
+
+/* Free tax calculator offer & sign-up */
+.light-text-link{color:#f4efe7;border-bottom-color:#c58b43}
+.offer-page{max-width:960px}
+.offer-page h2{font-size:clamp(30px,3.5vw,44px);margin:44px 0 12px}
+.offer-page h3{font:400 26px/1.15 var(--serif);margin:0 0 6px;letter-spacing:-.02em}
+.offer-page a{color:var(--bronze);text-decoration:underline;text-underline-offset:3px}
+.offer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:24px 0}
+.offer-point{background:#f8f5ee;border:1px solid var(--line);padding:20px 18px}
+.offer-index{display:block;font:700 10px var(--display);letter-spacing:.2em;color:var(--bronze);margin-bottom:12px}
+.offer-point p{font-size:12px;color:#5f5a53;margin:0}
+.offer-steps{margin:14px 0 24px;padding-left:20px;color:#514d47;font-size:14px}
+.offer-steps>li{margin:0 0 16px}
+.offer-steps ul{margin:8px 0 0;padding-left:20px}
+.offer-steps li li{margin:5px 0}
+.offer-email-form{display:grid;gap:14px;max-width:720px;margin:18px 0 34px}
+.offer-email-form label{display:grid;gap:6px;font:700 10px var(--display);letter-spacing:.08em;text-transform:uppercase;color:#4e4a44}
+.offer-email-form input,.offer-email-form textarea{width:100%;padding:12px 14px;border:1px solid #cfc6b8;background:#fff;color:var(--ink);font:14px/1.5 var(--sans);text-transform:none;letter-spacing:normal}
+.offer-email-form textarea{resize:vertical;min-height:90px}
+.offer-form-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:4px}
+.offer-form-actions .button{border:0;cursor:pointer}
+.offer-banner{background:#211f1c;color:#f4efe7;border:1px solid #4a3a28;padding:34px clamp(22px,4vw,46px);margin:34px clamp(22px,8vw,110px) 0}
+.offer-banner .eyebrow{color:#d7c8b5;margin-bottom:16px}
+.offer-banner h2{color:#f4f0e8;margin:0 0 10px}
+.offer-banner p{color:#c8c0b5;max-width:680px;margin:0 0 22px}
+.offer-banner-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.offer-banner-points{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px;color:#d7c8b5;font-size:12px}
+.offer-banner-points li:before{content:"\2014";color:var(--gold);margin-right:9px}
+@media(max-width:900px){.offer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.offer-grid{grid-template-columns:1fr}.offer-banner{margin:24px 22px 0;padding:28px 22px}.offer-banner-points{grid-template-columns:1fr}}

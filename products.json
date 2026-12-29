@@ -32,9 +32,27 @@
       "assets/orderly-books-mobile.webp"
     ],
     "documents": [
+      { "label": "Free tax calculator sign-up", "url": "/free-tax-calculator-signup" },
       { "label": "Privacy policy", "url": "/orderly-books-privacy-policy" },
       { "label": "Terms of service", "url": "/orderly-books-terms-of-service" },
       { "label": "Induction manual (PDF)", "url": "assets/Orderly-Books-Induction-Manual.pdf" }
+    ],
+    "offers": [
+      {
+        "eyebrow": "Orderly Books offer outside the app",
+        "title": "Free, live tax calculators for your website",
+        "description": "Through the real TaxTim affiliate offer, you can embed live South African tax calculators on any website for free. Register with TaxTim to receive your free embeddable calculator link, then paste one snippet into your page.",
+        "points": [
+          "Completely free: no licence fees and no usage limits",
+          "Live and always current with the latest SARS tax rates",
+          "Copy one snippet, paste it into any page, no coding required",
+          "Auto-resizing iframe: 24 individual and 7 company calculators"
+        ],
+        "ctaLabel": "Get the free embed link",
+        "ctaUrl": "/free-tax-calculator-signup",
+        "sourceLabel": "View the real TaxTim offer",
+        "sourceUrl": "https://www.taxtim.com/za/tax-widgets"
+      }
     ]
   },
   {
