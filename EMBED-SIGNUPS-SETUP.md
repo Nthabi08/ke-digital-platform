@@ -18,7 +18,7 @@ Sign-ups from `https://digital.kegroupko.co.za/free-tax-calculator-signup` are s
    - In the same project go to **Settings** → **Environment variables** → **Add secret**.
    - Set **Name** to exactly `ADMIN_KEY` and choose a strong passphrase you will remember (for example a long random phrase). Apply it to **Production** (and Preview if needed), then save and redeploy if prompted.
 
-That's it. Cloudflare Pages automatically deploys the API files in `functions/api/`.
+That's it. Cloudflare Pages automatically deploys the API files in `functions/api/` on the next build.
 
 ## Viewing and exporting sign-ups
 
