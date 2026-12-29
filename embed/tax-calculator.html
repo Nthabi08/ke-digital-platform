@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free embeddable South African tax calculator by Orderly Books. Estimate individual income tax, company tax, VAT and payroll deductions using versioned SARS rules that update automatically.">
+  <title>Free SARS Tax Calculator | Orderly Books</title>
+  <link rel="stylesheet" href="/embed/tax-calculator.css">
+  <script defer src="/embed/tax-calculator.js"></script>
+</head>
+<body>
+  <div class="ob-embed">
+    <header class="ob-head">
+      <div class="ob-brand">
+        <span class="ob-mark" aria-hidden="true">OB</span>
+        <div class="ob-brand-text"><strong>Orderly Books</strong><small>Free tax calculator · No subscription needed</small></div>
+      </div>
+      <div class="ob-head-actions">
+        <span class="ob-year" id="ob-year">SARS tax year</span>
+        <button type="button" class="ob-refresh" id="ob-refresh">Check SARS rules</button>
+      </div>
+    </header>
+
+    <p class="ob-notice">Enter the required totals for an instant estimate based on published SARS rates. This is an assisted estimate, not a filed return or tax advice. Confirm your figures and current rules before submitting to SARS.</p>
+
+    <div class="ob-tabs" id="ob-tabs" role="tablist" aria-label="Calculator type">
+      <button type="button" class="ob-tab active" role="tab" aria-selected="true" data-mode="individual">Individual income tax</button>
+      <button type="button" class="ob-tab" role="tab" aria-selected="false" data-mode="company">Company income tax</button>
+      <button type="button" class="ob-tab" role="tab" aria-selected="false" data-mode="vat">VAT</button>
+      <button type="button" class="ob-tab" role="tab" aria-selected="false" data-mode="payroll">Payroll deductions</button>
+    </div>
+
+    <div class="ob-body">
+      <section class="ob-panel ob-inputs" aria-labelledby="ob-mode-title">
+        <h2 id="ob-mode-title">Individual income tax</h2>
+        <p class="ob-mode-hint" id="ob-mode-hint">IRP6 / personal tax estimate</p>
+        <div class="ob-fields" id="ob-fields"></div>
+        <p class="ob-rule-note" id="ob-rule-note"></p>
+        <label class="ob-year-select">Tax year
+          <select id="ob-year-select"></select>
+        </label>
+      </section>
+
+      <section class="ob-panel ob-result" aria-live="polite">
+        <div class="ob-result-head">
+          <span id="ob-result-label">Estimated income tax payable</span>
+          <strong id="ob-result-value">R0,00</strong>
+          <small id="ob-result-detail"></small>
+        </div>
+        <div class="ob-breakdown" id="ob-breakdown"></div>
+        <details class="ob-brackets-wrap" id="ob-brackets-wrap"><summary>Marginal bracket breakdown</summary><div id="ob-brackets"></div></details>
+      </section>
+    </div>
+
+    <footer class="ob-foot">
+      <span>Powered by <a href="https://digital.kegroupko.co.za/product?product=orderly-books" target="_blank" rel="noopener noreferrer">Orderly Books — Accounting Studio</a> · Free to embed</span>
+      <span id="ob-rules-status">Versioned SARS rules</span>
+    </footer>
+  </div>
+</body>
+</html>

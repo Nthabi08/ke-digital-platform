@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "updatedAt": "2026-02-25",
+  "sourceUrl": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+  "years": [
+    {
+      "taxYear": "2024",
+      "label": "1 March 2023 – 29 February 2024",
+      "effectiveFrom": "2023-03-01",
+      "publishedOn": "2023-02-22",
+      "sourceUrl": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+      "brackets": [
+        { "upTo": 237100, "rate": 0.18 },
+        { "upTo": 370500, "rate": 0.26 },
+        { "upTo": 512800, "rate": 0.31 },
+        { "upTo": 673000, "rate": 0.36 },
+        { "upTo": 857900, "rate": 0.39 },
+        { "upTo": 1817000, "rate": 0.41 },
+        { "upTo": null, "rate": 0.45 }
+      ],
+      "rebates": { "primary": 17235, "secondary": 9444, "tertiary": 2997 },
+      "thresholds": { "under65": 95750, "age65to74": 141250, "age75Plus": 157900 },
+      "vatRate": 0.15,
+      "corporateTaxRate": 0.27,
+      "uifEmployeeRate": 0.01,
+      "uifEmployerRate": 0.01,
+      "uifWageCapMonthly": 17712,
+      "sdlRate": 0.01,
+      "sdlMonthlyThreshold": 8716
+    },
+    {
+      "taxYear": "2025",
+      "label": "1 March 2024 – 28 February 2025",
+      "effectiveFrom": "2024-03-01",
+      "publishedOn": "2024-02-21",
+      "sourceUrl": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+      "brackets": [
+        { "upTo": 237100, "rate": 0.18 },
+        { "upTo": 370500, "rate": 0.26 },
+        { "upTo": 512800, "rate": 0.31 },
+        { "upTo": 673000, "rate": 0.36 },
+        { "upTo": 857900, "rate": 0.39 },
+        { "upTo": 1817000, "rate": 0.41 },
+        { "upTo": null, "rate": 0.45 }
+      ],
+      "rebates": { "primary": 17235, "secondary": 9444, "tertiary": 3145 },
+      "thresholds": { "under65": 95750, "age65to74": 148217, "age75Plus": 165689 },
+      "vatRate": 0.15,
+      "corporateTaxRate": 0.27,
+      "uifEmployeeRate": 0.01,
+      "uifEmployerRate": 0.01,
+      "uifWageCapMonthly": 17712,
+      "sdlRate": 0.01,
+      "sdlMonthlyThreshold": 8716
+    },
+    {
+      "taxYear": "2026",
+      "label": "1 March 2025 – 28 February 2026",
+      "effectiveFrom": "2025-03-01",
+      "publishedOn": "2025-03-12",
+      "sourceUrl": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+      "brackets": [
+        { "upTo": 237100, "rate": 0.18 },
+        { "upTo": 370500, "rate": 0.26 },
+        { "upTo": 512800, "rate": 0.31 },
+        { "upTo": 673000, "rate": 0.36 },
+        { "upTo": 857900, "rate": 0.39 },
+        { "upTo": 1817000, "rate": 0.41 },
+        { "upTo": null, "rate": 0.45 }
+      ],
+      "rebates": { "primary": 17235, "secondary": 9444, "tertiary": 3145 },
+      "thresholds": { "under65": 95750, "age65to74": 148217, "age75Plus": 165689 },
+      "vatRate": 0.15,
+      "corporateTaxRate": 0.27,
+      "uifEmployeeRate": 0.01,
+      "uifEmployerRate": 0.01,
+      "uifWageCapMonthly": 17712,
+      "sdlRate": 0.01,
+      "sdlMonthlyThreshold": 8716
+    },
+    {
+      "taxYear": "2027",
+      "label": "1 March 2026 – 28 February 2027",
+      "effectiveFrom": "2026-03-01",
+      "publishedOn": "2026-02-25",
+      "sourceUrl": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+      "brackets": [
+        { "upTo": 245100, "rate": 0.18 },
+        { "upTo": 383100, "rate": 0.26 },
+        { "upTo": 530200, "rate": 0.31 },
+        { "upTo": 695800, "rate": 0.36 },
+        { "upTo": 887000, "rate": 0.39 },
+        { "upTo": 1878600, "rate": 0.41 },
+        { "upTo": null, "rate": 0.45 }
+      ],
+      "rebates": { "primary": 17820, "secondary": 9765, "tertiary": 3249 },
+      "thresholds": { "under65": 99000, "age65to74": 153250, "age75Plus": 171300 },
+      "vatRate": 0.15,
+      "corporateTaxRate": 0.27,
+      "uifEmployeeRate": 0.01,
+      "uifEmployerRate": 0.01,
+      "uifWageCapMonthly": 17712,
+      "sdlRate": 0.01,
+      "sdlMonthlyThreshold": 8716
+    }
+  ]
+}

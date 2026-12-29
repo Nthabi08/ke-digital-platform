@@ -74,29 +74,55 @@ ${offers}
 ${images ? `<section class="section-wrap gallery-section"><div class="section-heading"><div><p class="eyebrow"><span></span>Product visuals</p><h2>See the product.</h2></div></div><div class="product-gallery">${images}</div></section>` : ''}`;
 }
 
-function initTaxAffiliateEmail() {
-  const form = $('#tax-affiliate-email-form');
+function initTaxEmbedSignup() {
+  const form = $('#tax-embed-form');
   if (!form) return;
-  const status = $('#tax-affiliate-email-status');
-  const openLink = $('#open-tax-affiliate-email');
-  const fields = ['company', 'siteName', 'website', 'audience', 'marketing'];
-  const message = () => {
+  const snippetEl = $('#tax-embed-snippet');
+  const status = $('#tax-embed-status');
+  const openLink = $('#open-tax-embed-email');
+  const base = 'https://digital.kegroupko.co.za/embed/tax-calculator.html';
+  const modes = { individual: 'Individual income tax', company: 'Company income tax', vat: 'VAT', payroll: 'Payroll deductions' };
+
+  const snippet = () => {
     const d = new FormData(form);
-    return `Hello TaxTim,\n\nI would like to register as a TaxTim affiliate and get the free embeddable tax widget link for my website.\n\nCompany name and industry: ${String(d.get('company') || '').trim() || '[your company name and industry]'}\nName of website / app / mailing list: ${String(d.get('siteName') || '').trim() || '[name of your website / app / mailing list]'}\nWebsite address: ${String(d.get('website') || '').trim() || '[website address]'}\nSize of active user base / monthly traffic / mailing list: ${String(d.get('audience') || '').trim() || '[size of active user base / monthly traffic / mailing list]'}\nHow I intend to market / share TaxTim, to whom and how: ${String(d.get('marketing') || '').trim() || '[how you intend to market / share TaxTim, to whom and how]'}\n\nBy writing to you I agree to the TaxTim affiliate terms and conditions (https://www.taxtim.com/za/affiliate-signup).\n\nKind regards`;
+    const site = String(d.get('siteName') || '').trim().replace(/[<>/]/g, '').replace(/--/g, '-').slice(0, 120);
+    const url = String(d.get('website') || '').trim().slice(0, 240);
+    const mode = modes[d.get('mode')] ? d.get('mode') : 'individual';
+    const comment = site ? `<!-- Orderly Books free tax calculator${url ? ` for ${url}` : ''} -->\n` : '';
+    return `${comment}<iframe title="Free South African tax calculator by Orderly Books" src="${base}?mode=${mode}" width="100%" height="820" style="border:0;border-radius:12px;max-width:1080px;" loading="lazy"></iframe>`;
   };
-  const syncLink = () => {
-    if (openLink) openLink.href = `mailto:marketing@taxtim.com?subject=${encodeURIComponent('TaxTim affiliate signup — free tax widgets')}&body=${encodeURIComponent(message())}`;
+
+  const emailBody = () => {
+    const d = new FormData(form);
+    return `Hello Karolo Entle Group,\n\nI would like to enquire about custom branding for the free Orderly Books embeddable tax calculator.\n\nWebsite / business name: ${String(d.get('siteName') || '').trim() || '[your website name]'}\nWebsite address: ${String(d.get('website') || '').trim() || '[your website address]'}\nStarting calculator: ${modes[d.get('mode')] || modes.individual}\nContact email: ${String(d.get('email') || '').trim() || '[your email address]'}\n\nKind regards`;
   };
-  fields.forEach(name => form.elements[name]?.addEventListener('input', syncLink));
-  syncLink();
-  $('#copy-tax-affiliate-email')?.addEventListener('click', async () => {
-    const text = message();
+
+  const sync = () => {
+    if (snippetEl) snippetEl.textContent = snippet();
+    if (openLink) openLink.href = `mailto:kegroupko@outlook.com?subject=${encodeURIComponent('Orderly Books free tax calculator embed')}&body=${encodeURIComponent(emailBody())}`;
+  };
+  form.addEventListener('input', sync);
+  form.addEventListener('change', sync);
+  sync();
+
+  $('#copy-tax-embed-snippet')?.addEventListener('click', async () => {
+    const text = snippet();
     try {
       await navigator.clipboard.writeText(text);
-      if (status) status.textContent = 'Email text copied. Paste it into an email to marketing@taxtim.com.';
+      if (status) status.textContent = 'Embed snippet copied. Paste it into the HTML of your website.';
     } catch {
-      if (status) status.textContent = 'Clipboard unavailable here — use “Open in email app” or select and copy the message from your email app.';
-      syncLink();
+      try {
+        const range = document.createRange();
+        range.selectNodeContents(snippetEl);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        const ok = document.execCommand('copy');
+        selection.removeAllRanges();
+        if (status) status.textContent = ok ? 'Embed snippet copied. Paste it into the HTML of your website.' : 'Select the snippet above and press Ctrl+C to copy it.';
+      } catch {
+        if (status) status.textContent = 'Select the snippet above and press Ctrl+C to copy it.';
+      }
     }
   });
 }
@@ -129,5 +155,5 @@ if (toggle) {
 $('#year') && ($('#year').textContent = new Date().getFullYear());
 initHome();
 initProduct();
-initTaxAffiliateEmail();
+initTaxEmbedSignup();
 initContactForm();
