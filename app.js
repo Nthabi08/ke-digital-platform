@@ -105,6 +105,42 @@ function initTaxEmbedSignup() {
   form.addEventListener('change', sync);
   sync();
 
+  const saveButton = $('#save-tax-embed-signup');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const siteName = String(d.get('siteName') || '').trim().slice(0, 120);
+    const website = String(d.get('website') || '').trim().slice(0, 240);
+    const mode = modes[d.get('mode')] ? d.get('mode') : 'individual';
+    const email = String(d.get('email') || '').trim().slice(0, 160);
+    if (!siteName) {
+      if (status) status.textContent = 'Please enter your website or business name first.';
+      form.elements.siteName?.focus();
+      return;
+    }
+    if (saveButton) { saveButton.disabled = true; saveButton.textContent = 'Saving…'; }
+    if (status) status.textContent = 'Saving your sign-up…';
+    try {
+      const response = await fetch('/api/embed-signups', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ siteName, website, mode, email })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (response.ok && data.ok) {
+        if (status) status.textContent = 'Sign-up saved. Your embed snippet is ready below — copy it and paste it into your site.';
+      } else if (response.status === 503) {
+        if (status) status.textContent = 'Your embed snippet is ready below. Sign-up storage is not configured yet — email kegroupko@outlook.com to register.';
+      } else {
+        if (status) status.textContent = data.error || 'Could not save your sign-up right now. Your embed snippet is still ready below.';
+      }
+    } catch {
+      if (status) status.textContent = 'Could not reach the sign-up service. Your embed snippet is still ready below.';
+    } finally {
+      if (saveButton) { saveButton.disabled = false; saveButton.textContent = 'Save my sign-up'; }
+    }
+  });
+
   $('#copy-tax-embed-snippet')?.addEventListener('click', async () => {
     const text = snippet();
     try {
