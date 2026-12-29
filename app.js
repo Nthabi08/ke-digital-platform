@@ -80,7 +80,7 @@ function initTaxEmbedSignup() {
   const snippetEl = $('#tax-embed-snippet');
   const status = $('#tax-embed-status');
   const openLink = $('#open-tax-embed-email');
-  const base = 'https://digital.kegroupko.co.za/embed/tax-calculator.html';
+  const base = 'https://digital.kegroupko.co.za/embed/tax-calculator';
   const modes = { individual: 'Individual income tax', company: 'Company income tax', vat: 'VAT', payroll: 'Payroll deductions' };
 
   const snippet = () => {
