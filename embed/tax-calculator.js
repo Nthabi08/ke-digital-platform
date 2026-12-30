@@ -451,7 +451,7 @@
     }
     const button = $('ob-refresh');
     button.disabled = true;
-    button.textContent = 'Checking…';
+    button.textContent = 'REFRESHING…';
     try {
       const response = await fetch(RULES_URL, { cache: 'no-store' });
       if (!response.ok) throw new Error('Feed unavailable');
@@ -466,7 +466,7 @@
       state.rulesMessage = 'Using bundled SARS rules offline';
     } finally {
       button.disabled = false;
-      button.textContent = 'Check SARS rules';
+      button.textContent = 'REFRESH SARS RULES';
       renderYearSelect();
       renderResult();
     }
